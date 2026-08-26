@@ -1,0 +1,30 @@
+{
+  "name": "heir",
+  "displayName": "HEIR",
+  "version": "2.0.5",
+  "description": "honest MCP for jurisdictions and inheritance calculators",
+  "author": {
+    "name": "HEIR Labs / HEIR Pte. Ltd.",
+    "email": "logan@h3ir.com"
+  },
+  "homepage": "https://heir.es",
+  "repository": "https://github.com/heirlabs/heir-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "inheritance",
+    "estate-planning",
+    "mcp",
+    "jurisdictions"
+  ],
+  "variables": {
+    "type": "object",
+    "properties": {
+      "HEIR_API_KEY": {
+        "type": "string",
+        "description": "developer key from https://heir.es/developers"
+      }
+    },
+    "required": ["HEIR_API_KEY"]
+  }
+}

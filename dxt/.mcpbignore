@@ -1,0 +1,4 @@
+*.mcpb
+*.dxt
+.gitignore
+.mcpbignore

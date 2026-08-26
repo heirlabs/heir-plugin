@@ -1,0 +1,67 @@
+{
+  "manifest_version": "0.3",
+  "name": "heir",
+  "display_name": "HEIR",
+  "version": "2.0.5",
+  "description": "Jurisdictions and inheritance calculators via MCP. Vault plaintext never leaves the device. Not legal advice. Product interview: https://heir.es/interview",
+  "long_description": "HEIR MCP for Claude Desktop. Calls the pinned npm stdio client (`@morbidcorp/heir@2.0.5`) so jurisdictions and hosted calculators are available locally. Vault plaintext never leaves the device; PIN `/load` is not an MCP tool. This is not legal or financial advice. Humans start at https://heir.es/interview. Sideload only until submitted to the Claude Desktop directory.",
+  "author": {
+    "name": "HEIR Labs",
+    "url": "https://heir.es"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/heirlabs/heir-plugin.git"
+  },
+  "homepage": "https://heir.es",
+  "documentation": "https://docs.heir.es/mcp",
+  "support": "https://heir.es/interview",
+  "icon": "icon.png",
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {
+      "command": "npx",
+      "args": ["-y", "@morbidcorp/heir@2.0.5", "stdio"],
+      "env": {
+        "HEIR_API_KEY": "${user_config.heir_api_key}"
+      }
+    }
+  },
+  "tools": [
+    {
+      "name": "heir_capabilities_search",
+      "description": "Search the read-only HEIR capability projection."
+    },
+    {
+      "name": "heir_jurisdiction_list",
+      "description": "List supported jurisdictions."
+    }
+  ],
+  "tools_generated": true,
+  "keywords": [
+    "estate-planning",
+    "inheritance",
+    "jurisdictions",
+    "mcp",
+    "legal-tech"
+  ],
+  "license": "MIT",
+  "privacy_policies": ["https://heir.es/privacy"],
+  "compatibility": {
+    "claude_desktop": ">=0.10.0",
+    "platforms": ["darwin", "win32", "linux"],
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  },
+  "user_config": {
+    "heir_api_key": {
+      "type": "string",
+      "title": "HEIR_API_KEY",
+      "description": "Developer API key from https://heir.es/developers. Stored as a secret. Never paste it into chat.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}

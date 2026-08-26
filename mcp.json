@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "heir": {
+      "url": "https://mcp.heir.es/mcp",
+      "headers": {
+        "Authorization": "Bearer ${HEIR_API_KEY}"
+      }
+    },
+    "heir-stdio": {
+      "command": "npx",
+      "args": ["-y", "@morbidcorp/heir@2.0.5"],
+      "env": {
+        "HEIR_API_KEY": "${HEIR_API_KEY}"
+      }
+    }
+  }
+}
