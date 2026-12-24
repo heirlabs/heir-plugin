@@ -37,4 +37,4 @@ https://heir.es/privacy
 
 ## License
 
-MIT
+MIT + NO CLAUDE License (MITNC-1.0), a source-available license. See [LICENSE](LICENSE).
